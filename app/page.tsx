@@ -23,6 +23,7 @@ export default function HomePage() {
           <div className="editorial-shade" />
         </div>
         <div className="container editorial-content">
+          <div className="winter-greeting">გილოცავთ ახალ წელს!</div>
           <div className="hero-pretitle">
             <span className="hero-line" />
             რესტორანი და საბანკეტო სივრცე · მარტვილი

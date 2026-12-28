@@ -1,6 +1,8 @@
 import Header from "@/components/Header/Header";
 import "./globals.css";
 import "./experience.css";
+import "./winter.css";
+import WinterAtmosphere from "@/components/Experience/WinterAtmosphere";
 import Footer from "@/components/Footer/Footer";
 import { Metadata } from "next";
 import Script from "next/script";
@@ -110,6 +112,7 @@ export default function RootLayout({
         <Header />
         <main id="main-content">{children}</main>
         <Footer />
+        <WinterAtmosphere />
       </body>
     </html>
   );
