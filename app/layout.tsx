@@ -109,10 +109,10 @@ export default function RootLayout({
         <Suspense fallback={null}>
           <Analytics />
         </Suspense>
+        <WinterAtmosphere />
         <Header />
         <main id="main-content">{children}</main>
         <Footer />
-        <WinterAtmosphere />
       </body>
     </html>
   );
